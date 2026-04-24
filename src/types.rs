@@ -62,6 +62,7 @@ pub struct Quote {
 
 #[contracttype]
 #[derive(Clone)]
+/// Captures the details of a single operation within a session.
 pub struct OperationContext {
     pub session_id: u64,
     pub operation_index: u64,
